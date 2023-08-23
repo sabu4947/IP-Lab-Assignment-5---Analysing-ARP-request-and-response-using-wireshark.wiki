@@ -64,6 +64,25 @@ Source -> 00:d0:59:a9:3d:6d
 Destination -> ff:ff:ff:ff:ff:ff
 
 
+b. Give the hexadecimal value for the two-byte Ethernet Frame type field.
+
+![3b](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/c68ecacc-dc4d-4109-8e2f-5a3e1bd983ee)
+
+The hex value of the two byte field is 0x0806
+
+
+c. How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+
+![3c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/ef62f59d-a7e4-4b85-bc14-b25718b154c2)
+
+On clicking the OPCODE field we get to see the hex values 20-21. On clicking the hex values we see that the OPCODE field begins at 20 th field.
+
+
+d. What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
+
+
+
+
 
 
 
