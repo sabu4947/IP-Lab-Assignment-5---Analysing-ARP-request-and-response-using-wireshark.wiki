@@ -15,7 +15,12 @@ b. What is the 48-bit destination address in the Ethernet frame? Is this the Eth
 
 ![1b1](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/6d28ba8c-0af6-49e3-8a0a-5df14dac2be3)
 
-The 48 bit destination address in the Ethernet frame is 00:06:25:da:af:73 which is the address of the router/gateway
+The 48 bit destination address in the Ethernet frame is 00:06:25:da:af:73 which is the address of the router/gateway.
+
+
+![1b2](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/387ec4e3-831b-4fa6-b6a0-b85411206fc9)
+
+No this is the address of the router/gateway to which the source computer is sending the request.From there it gets transferred to the destination computer.
 
 
 
