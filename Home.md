@@ -136,6 +136,13 @@ The value of the destination address is 00 d0 59 a9 3d 68.
 
 
 
+e. There is yet another computer on this network, as indicated by packet 6 – another ARP request. Why is there no ARP reply (sent in response to the ARP request in packet 6) in the packet trace.
+
+![4e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/09c39ae9-91e3-4fb5-aaf2-e4e168c95eaf)
+
+
+
+
 
 
 
