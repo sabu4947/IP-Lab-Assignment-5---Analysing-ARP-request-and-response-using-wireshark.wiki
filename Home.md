@@ -51,6 +51,19 @@ c. Give the hexadecimal value for the two-byte Frame type field. What upper laye
 The hex value of the two byte frame field is 0x0800. It corresponds to IPV4 layer.
 
 
+3. Answer the following questions based on the contents of the ARP Request packets.
+
+a. What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP request message?
+
+![2d](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/d174dbb9-70c2-4710-80b7-d931fe806586)
+
+The address of
+
+Source -> 00:d0:59:a9:3d:6d
+
+Destination -> ff:ff:ff:ff:ff:ff
+
+
 
 
 
