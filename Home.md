@@ -132,6 +132,8 @@ The hex value of the source address is 00 06 25 da af 73.
 
 ![4d2](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/e8033a9f-d3a8-4aa8-b235-16d7f0f15ecc)
 
+The value of the destination address is 00 d0 59 a9 3d 68.
+
 
 
 
