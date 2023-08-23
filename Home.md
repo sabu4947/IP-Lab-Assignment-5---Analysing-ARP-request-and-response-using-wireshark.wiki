@@ -8,7 +8,16 @@ a. What is the 48-bit Ethernet address of your computer?
 
 ![1a](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/9eaa4c08-00b5-4c5c-a3e5-f80b13a860b6)
 
-The 48 bit ethernet address of the source computer is 00:d0:59:a9:3d:68
+The 48 bit ethernet address of the source computer is 00:d0:59:a9:3d:68.
+
+
+b. What is the 48-bit destination address in the Ethernet frame? Is this the Ethernet address of gaia.cs.umass.edu? What device has this as its Ethernet address?
+
+![1b1](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/6d28ba8c-0af6-49e3-8a0a-5df14dac2be3)
+
+The 48 bit destination address in the Ethernet frame is 00:06:25:da:af:73 which is the address of the router/gateway
+
+
 
 
 
