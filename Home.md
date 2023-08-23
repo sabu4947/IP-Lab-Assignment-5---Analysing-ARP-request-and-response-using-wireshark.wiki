@@ -140,6 +140,9 @@ e. There is yet another computer on this network, as indicated by packet 6 – a
 
 ![4e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/09c39ae9-91e3-4fb5-aaf2-e4e168c95eaf)
 
+There is no response for the second ARP request packet because ARP request packet is a broadcast message and the arp response is unicast . So the system which has the ip that is queried by the server will send a unicast response packet back to the router. 
+So since the traffic is captured from this system which has the ip .105,we are not able to see the reply arp packet which is sent back.
+
 
 
 
