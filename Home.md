@@ -44,6 +44,12 @@ b. What is the destination address in the Ethernet frame? Is this the Ethernet a
 
 The Ethernet address of destination in reply packet is 00:d0:59;a9:ed:68
 
+c. Give the hexadecimal value for the two-byte Frame type field. What upper layer protocol does this correspond to?
+
+![2c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/87b6071e-6e31-44a9-a069-4acff76406b3)
+
+The hex value of the two byte frame field is 0x0800. It corresponds to IPV4 layer.
+
 
 
 
