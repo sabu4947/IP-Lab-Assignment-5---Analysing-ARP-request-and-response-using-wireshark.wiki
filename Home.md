@@ -73,12 +73,25 @@ The hex value of the two byte field is 0x0806
 
 c. How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
 
-![3c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/ef62f59d-a7e4-4b85-bc14-b25718b154c2)
+![3c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/bf590380-136f-4b01-994f-9153360ac647)
+
 
 On clicking the OPCODE field we get to see the hex values 20-21. On clicking the hex values we see that the OPCODE field begins at 20 th field.
 
 
 d. What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
+
+![3c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/d765df5f-0e88-4edf-8ac4-3e385a867406)
+
+
+e. Does the ARP message contain the IP address of the sender?
+
+![3e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/a98f1fab-4ec3-4dda-b2ba-ca4c395799e5)
+
+Yes it contains the sender IP address .
+
+
+f. Where in the ARP request does the “question” appear – the Ethernet address of the machine whose corresponding IP address is being queried?
 
 
 
