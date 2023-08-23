@@ -93,6 +93,16 @@ Yes it contains the sender IP address .
 
 f. Where in the ARP request does the “question” appear – the Ethernet address of the machine whose corresponding IP address is being queried?
 
+![3f](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/9477222a-bfb9-49e1-83e0-5ea2c1cfe0cf)
+
+From the above we can see that the request where the sender asks which system has the IP address 192.168.1.1.
+
+
+
+4. Answer the following questions based on the contents of the ARP Reply packets.
+
+a. How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+
 
 
 
