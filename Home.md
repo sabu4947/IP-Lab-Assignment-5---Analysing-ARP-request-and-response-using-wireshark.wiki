@@ -34,6 +34,16 @@ The hex value of the 2 byte frame field is 0x0800 . It corresponds to IPV4 proto
 
 a. What is the value of the Ethernet source address?
 
+![2a](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/944eb429-e471-4f31-8717-17592b8ec59f)
+
+The value of ethernet source address in reply packet is 00:06:25:da:af:73
+
+b. What is the destination address in the Ethernet frame? Is this the Ethernet address of your computer?
+
+![2b](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/e505589b-cc62-48a8-ae92-a6b77ea50b6c)
+
+The Ethernet address of destination in reply packet is 00:d0:59;a9:ed:68
+
 
 
 
