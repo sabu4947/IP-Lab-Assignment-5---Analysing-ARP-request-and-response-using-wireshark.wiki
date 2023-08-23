@@ -23,6 +23,19 @@ The 48 bit destination address in the Ethernet frame is 00:06:25:da:af:73 which 
 No this is the address of the router/gateway to which the source computer is sending the request.From there it gets transferred to the destination computer.
 
 
+c. Give the hexadecimal value for the two-byte Frame type field. What upper layer protocol does this correspond to
+
+![1c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/ca19a1f7-99cb-457d-a73a-2e19e98496d0)
+
+The hex value of the 2 byte frame field is 0x0800 . It corresponds to IPV4 protocol.
+
+
+2. Answer the following questions based on the contents of the Ethernet frame containing the first byte of the HTTP response message.
+
+a. What is the value of the Ethernet source address?
+
+
+
 
 
 
