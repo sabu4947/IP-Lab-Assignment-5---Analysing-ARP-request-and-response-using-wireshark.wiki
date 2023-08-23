@@ -103,6 +103,17 @@ From the above we can see that the request where the sender asks which system ha
 
 a. How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
 
+![4a](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/fa75f256-2207-471e-b692-da02585584a7)
+
+It begins at 20-21 st field.
+
+
+b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?
+
+![4b](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/fb7e7d43-a82c-4ffb-93cc-87e854eff713)
+
+The value of the OPCODE field within the arp payload in response packet is 2.
+
 
 
 
