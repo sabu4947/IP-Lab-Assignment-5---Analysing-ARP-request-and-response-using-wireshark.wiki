@@ -6,6 +6,9 @@ Use the provided pcap file (Arp) to answer the following questions.
 
 a. What is the 48-bit Ethernet address of your computer?
 
+![1a](https://github.com/sabu4947/IP-Lab-Assignment-5---Analysing-ARP-request-and-response-using-wireshark/assets/54542719/f8347996-9ab4-4de2-b043-41d2a5f722cf)
+
+
 
 
 The 48 bit ethernet address of the source computer is 00:d0:59:a9:3d:68.
